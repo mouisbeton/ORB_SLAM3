@@ -177,6 +177,9 @@ public:
     std::vector<MapPoint*> GetTrackedMapPoints();
     std::vector<cv::KeyPoint> GetTrackedKeyPointsUn();
 
+    // All map points of the active map, e.g. to publish the map to ROS.
+    std::vector<MapPoint*> GetAllMapPoints();
+
     // For debugging
     double GetTimeFromIMUInit();
     bool isLost();
